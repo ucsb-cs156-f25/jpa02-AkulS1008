@@ -20,7 +20,7 @@ public class Developer {
         // You may use just the name that is used on <https://bit.ly/cs156-f25-teams>
         // i.e. your first name, or your first and initial of last name
 
-        return "AKUL SINGH";
+        return "Akul S.";
     }
 
     /**
@@ -40,12 +40,12 @@ public class Developer {
     public static Team getTeam() {
         // TODO: Change this to your team name
         Team team = new Team("f25-15");
-        team.addMember("ANDREW XIONG");
-        team.addMember("TIM NGUYEN");
-        team.addMember("AKUL SINGH");
-        team.addMember("GUNTASH GILL");
-        team.addMember("JAYDEN LI");
-        team.addMember("KELVIN FANG");
+        team.addMember("Andrew X.");
+        team.addMember("Tim N.");
+        team.addMember("Akul S.");
+        team.addMember("Guntash G.");
+        team.addMember("Jayden L.");
+        team.addMember("Kelvin F.");
         return team;
     }
 }

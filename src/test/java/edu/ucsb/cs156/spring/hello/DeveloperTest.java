@@ -21,7 +21,7 @@ public class DeveloperTest {
 
     @Test
     public void getName_returns_correct_name() {
-        assertEquals("AKUL SINGH", Developer.getName());
+        assertEquals("Akul S.", Developer.getName());
         assertEquals("AkulS1008", Developer.getGithubId()); 
     }
 
@@ -36,12 +36,12 @@ public class DeveloperTest {
     @Test
     public void getTeam_returns_team_with_correct_members() {
         Team  t = Developer.getTeam();
-        assertTrue(t.getMembers().contains("AKUL SINGH"),"Team should contain AKUL");
-        assertTrue(t.getMembers().contains("JAYDEN LI"),"Team should contain JAYDEN");
-        assertTrue(t.getMembers().contains("TIM NGUYEN"),"Team should contain TIM");
-        assertTrue(t.getMembers().contains("KELVIN FANG"),"Team should contain KELVIN");
-        assertTrue(t.getMembers().contains("ANDREW XIONG"),"Team should contain ANDREW");
-        assertTrue(t.getMembers().contains("GUNTASH GILL"),"Team should contain GUNTASH");
+        assertTrue(t.getMembers().contains("Akul S."),"Team should contain Akul");
+        assertTrue(t.getMembers().contains("Jayden L."),"Team should contain Jayden");
+        assertTrue(t.getMembers().contains("Tim N."),"Team should contain Tim");
+        assertTrue(t.getMembers().contains("Kelvin F."),"Team should contain Kelvin");
+        assertTrue(t.getMembers().contains("Andrew X."),"Team should contain Andrew");
+        assertTrue(t.getMembers().contains("Guntash G."),"Team should contain Guntash");
     }
 
 
