@@ -20,7 +20,7 @@ public class Developer {
         // You may use just the name that is used on <https://bit.ly/cs156-f25-teams>
         // i.e. your first name, or your first and initial of last name
 
-        return "Chris G.";
+        return "AKUL SINGH";
     }
 
     /**
@@ -29,8 +29,7 @@ public class Developer {
      */
 
     public static String getGithubId() {
-        // TODO: Change this to your github id
-        return "cgaucho";
+        return "AkulS1008";
     }
 
     /**
@@ -40,13 +39,13 @@ public class Developer {
     
     public static Team getTeam() {
         // TODO: Change this to your team name
-        Team team = new Team("f25-xx");
-        team.addMember("Alice");
-        team.addMember("Bob");
-        team.addMember("Chris G.");
-        team.addMember("Danny");
-        team.addMember("Eve");
-        team.addMember("Frances");
+        Team team = new Team("f25-15");
+        team.addMember("ANDREW XIONG");
+        team.addMember("TIM NGUYEN");
+        team.addMember("AKUL SINGH");
+        team.addMember("GUNTASH GILL");
+        team.addMember("JAYDEN LI");
+        team.addMember("KELVIN FANG");
         return team;
     }
 }
